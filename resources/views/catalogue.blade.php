@@ -1,0 +1,10 @@
+<!-- resources/views/catalogue.blade.php -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Catalogue</title>
+</head>
+<body>
+    <h1>Catalogue</h1>
+</body>
+</html>
