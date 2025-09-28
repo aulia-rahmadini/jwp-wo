@@ -1,9 +1,4 @@
-<!-- resources/views/homepage.blade.php -->
-@extends('layouts.app')
-
-@section('title', 'Homepage')
-
-@section('content')
+<x-guest-layout>
     <!-- Header Section -->
     <header class="relative mb-20">
         <img src="/images/header_jwp.png" alt="Wedding Header" class="w-full h-[650px] object-cover">
@@ -56,4 +51,4 @@
             </div>
         </div>
     </section>
-@endsection
+</x-guest-layout>

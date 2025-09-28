@@ -1,14 +1,14 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Edit Katalog</title>
-    @vite('resources/css/app.css')
-</head>
-<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+@extends('layouts.app')
+
+@section('title', 'Edit Katalog')
+
+@section('page-title', 'Edit Katalog')
+
+@section('content')
     <div class="bg-white shadow-lg rounded-xl w-full max-w-lg p-6">
         <h1 class="text-2xl font-bold mb-6 text-center text-gray-800">Edit Katalog</h1>
 
-        <form action="{{ route('catalog.update', $catalog->id) }}" method="POST" enctype="multipart/form-data" class="space-y-4">
+        <form action="{{ route('admin.catalog.update', $catalog->id) }}" method="POST" enctype="multipart/form-data" class="space-y-4">
             @csrf
             @method('PUT')
 
@@ -48,10 +48,9 @@
 
             <!-- Tombol -->
             <div class="flex justify-between mt-6">
-                <a href="{{ route('catalog.index') }}" class="px-4 py-2 bg-gray-500 text-white rounded-lg hover:bg-gray-600">Kembali</a>
+                <a href="{{ route('admin.catalog.index') }}" class="px-4 py-2 bg-gray-500 text-white rounded-lg hover:bg-gray-600">Kembali</a>
                 <button type="submit" class="px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700">Update</button>
             </div>
         </form>
     </div>
-</body>
-</html>
+@endsection

@@ -1,10 +1,10 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Tambah Katalog</title>
-    @vite('resources/css/app.css')
-</head>
-<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+@extends('layouts.app')
+
+@section('title', 'Tambah Katalog')
+
+@section('page-title', 'Tambah Katalog')
+
+@section('content')
     <div class="bg-white shadow-lg rounded-xl w-full max-w-lg p-6">
         <h1 class="text-2xl font-bold mb-6 text-center text-gray-800">Tambah Katalog</h1>
 
@@ -26,7 +26,7 @@
             </div>
         @endif
 
-        <form action="{{ route('catalog.store') }}" method="POST" enctype="multipart/form-data" class="space-y-4">
+        <form action="{{ route('admin.catalog.store') }}" method="POST" enctype="multipart/form-data" class="space-y-4">
             @csrf
 
             <!-- Nama -->
@@ -72,12 +72,11 @@
 
             <!-- Tombol -->
             <div class="flex justify-between mt-6">
-                <a href="{{ route('catalog.index') }}"
+                <a href="{{ route('admin.catalog.index') }}"
                    class="px-4 py-2 bg-gray-500 text-white rounded-lg hover:bg-gray-600">Kembali</a>
                 <button type="submit"
                         class="px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700">Simpan</button>
             </div>
         </form>
     </div>
-</body>
-</html>
+@endsection
